@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+/* Global reset to eliminate hidden shadows or margins */
+* {
+  margin: 0;
+  padding: 0;
+  box-shadow: none !important;
+  outline: none !important;
+}
+
+html, body, #root {
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+  background-color: #ffffff;
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
